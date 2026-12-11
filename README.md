@@ -116,6 +116,7 @@ No existe esa opción. Escribe en la consola `bind M "toggle mm_big 0 1"`; cambi
 | Mapa en blanco o iconos raros | Falta copiar `images` en `t6\images`. |
 | M no abre el mapa | Revisa la tecla en Controles. Si M ya era de otra acción, el mod eligió la siguiente libre. |
 | El mapa tiembla al girar | Prueba `set mm_giro 0`, `1`, `2` o `3`. |
+| No puedo unirme al grupo o partida de mis amigos | Plutonium sólo deja unirse a partidas con el mismo mod cargado. Escribe `unloadmod` en la consola antes de unirte y `loadmod zm_minimapa` después; o que todos carguen el mod. |
 | Iconos del minimapa (botellas, bastón, portal) en los deslizadores de Opciones o Sonido | Venías de la v0.26.1 o anterior: ejecuta `instalar.bat`, o borra `menu_mp_pip_outline.iwi`, `menu_mp_pip_blue.iwi`, `menu_mp_pip_green.iwi` y `menu_mp_pip_red.iwi` de `t6\images` y de `t6\mods\zm_minimapa\images`. |
 | Cambiaron tus controles | Plutonium usa controles aparte con un mod cargado; ajústalos una vez. |
 
