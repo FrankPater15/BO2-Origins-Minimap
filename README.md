@@ -56,7 +56,11 @@ Entra a [**Releases**](https://github.com/FrankPater15/BO2-Origins-Minimap/relea
 
 > No uses el botón verde **Code** ni los archivos *Source code*: traen también archivos de desarrollo.
 
-### 2. Copia las dos carpetas
+### 2. Instala
+
+**Lo fácil:** descomprime el zip, cierra el juego y haz doble clic en **`instalar.bat`**. Copia todo en su sitio y borra las imágenes de versiones viejas que cambiaban los menús. Luego salta al paso 3.
+
+**A mano:**
 
 1. Cierra el juego.
 2. Pulsa **Windows + R**, pega esto y dale a Enter:
@@ -112,7 +116,7 @@ No existe esa opción. Escribe en la consola `bind M "toggle mm_big 0 1"`; cambi
 | Mapa en blanco o iconos raros | Falta copiar `images` en `t6\images`. |
 | M no abre el mapa | Revisa la tecla en Controles. Si M ya era de otra acción, el mod eligió la siguiente libre. |
 | El mapa tiembla al girar | Prueba `set mm_giro 0`, `1`, `2` o `3`. |
-| Los deslizadores de Opciones salen con portales morados | Venías de la v0.26.0-beta o anterior: borra `menu_mp_pip_outline.iwi` de `t6\images` y de `t6\mods\zm_minimapa\images`. |
+| Iconos del minimapa (botellas, bastón, portal) en los deslizadores de Opciones o Sonido | Venías de la v0.26.1 o anterior: ejecuta `instalar.bat`, o borra `menu_mp_pip_outline.iwi`, `menu_mp_pip_blue.iwi`, `menu_mp_pip_green.iwi` y `menu_mp_pip_red.iwi` de `t6\images` y de `t6\mods\zm_minimapa\images`. |
 | Cambiaron tus controles | Plutonium usa controles aparte con un mod cargado; ajústalos una vez. |
 
 <h2><img src="capturas/readme/t-consola.svg" width="100%" alt="Consola"></h2>
@@ -143,3 +147,7 @@ Proyecto de fans, gratuito y no oficial, sin relación con Activision, Treyarch 
 [PolyForm Noncommercial 1.0.0](LICENSE) para el código y los iconos propios: puedes usarlo, modificarlo y compartirlo gratis dando crédito, pero **no venderlo ni usarlo con fines comerciales**.
 
 No cubre Call of Duty ni el diseño del mapa Origins, que pertenecen a sus dueños.
+
+## Pruebas
+
+`python -m unittest discover -s pruebas -v` revisa, sin abrir el juego, que cada icono tenga su imagen, que el mod no reemplace imágenes de los menús del juego, que el `.iwd` coincida con los archivos sueltos y que el Lua y el GSC estén bien cerrados. Se ejecutan solas en GitHub con cada cambio.

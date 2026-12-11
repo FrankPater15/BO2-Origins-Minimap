@@ -8,12 +8,12 @@ init()
 	precacheshader( "white" );
 	precacheshader( "menu_lobby_icon_twitter" );
 	precacheshader( "zombies_rank_5" );
-	precacheshader( "menu_mp_pip_blue" );
+	precacheshader( "menu_mp_weapons_qcw" );
 	precacheshader( "menu_mp_lobby_icon_film" );
 	precacheshader( "menu_mp_lobby_views_bg" );
 	precacheshader( "menu_mp_fileshare_custom" );
-	precacheshader( "menu_mp_pip_red" );
-	precacheshader( "menu_mp_pip_green" );
+	precacheshader( "menu_mp_weapons_hk416" );
+	precacheshader( "menu_mp_weapons_srm" );
 	precacheshader( "menu_mp_lobby_icon_customgamemode" );
 	precacheshader( "menu_mp_lobby_icon_clip" );
 	precacheshader( "menu_mp_lobby_icon_screenshot" );
