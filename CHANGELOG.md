@@ -2,6 +2,17 @@
 
 La numeración sigue las versiones internas de desarrollo: `0.18.0` es la versión 18.
 
+## 0.27.0 (2026-12-10)
+
+- Corregido: los deslizadores de Opciones > Sonido mostraban botellas de Stamin-Up y Mule Kick y el bastón. Esos iconos usan ahora imágenes que los menús de Zombies no dibujan
+- `instalar.bat`: copia el mod y borra las imágenes viejas que causaban el problema
+- Pruebas automáticas (`pruebas/test_mod.py`) que se ejecutan en GitHub con cada cambio
+- Si instalas a mano, borra `menu_mp_pip_blue.iwi`, `menu_mp_pip_green.iwi` y `menu_mp_pip_red.iwi` de `t6\images` y de `t6\mods\zm_minimapa\images`
+
+### Sin comprobar
+
+- Que los nuevos nombres de imagen no aparezcan en ningún otro menú; probado sólo con pruebas automáticas
+
 ## 0.26.1 (2026-11-25)
 
 Versión estable. Los archivos del mod son los mismos de la 0.26.1-beta. Probada en solitario.

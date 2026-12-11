@@ -50,8 +50,8 @@ MM.PerkMat = {
 	J = "menu_mp_lobby_icon_film",
 	R = "menu_mp_lobby_views_bg",
 	S = "menu_mp_fileshare_custom",
-	M = "menu_mp_pip_red",
-	K = "menu_mp_pip_green",
+	M = "menu_mp_weapons_hk416",
+	K = "menu_mp_weapons_srm",
 }
 -- logos the game itself has loaded, shown on the label of each bottle
 MM.PerkLogo = {
@@ -1106,7 +1106,7 @@ MM.Attach = function(parent)
 		{ "Speed Cola", "S" },
 		{ "Stamin-Up", "M" },
 		{ "Mule Kick (en la cripta)", "K" },
-		{ "Baston (cripta y Crazy Place)", pic("menu_mp_pip_blue", 20) },
+		{ "Baston (cripta y Crazy Place)", pic("menu_mp_weapons_qcw", 20) },
 		{ "Portal (Crazy Place)", portal },
 	}
 	for i = 1, #rows do
